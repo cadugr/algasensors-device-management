@@ -1,4 +1,4 @@
-package com.anonymous.algasensors.device.management;
+package com.anonymous.algasensors.device.management.common;
 
 import io.hypersistence.tsid.TSID;
 
