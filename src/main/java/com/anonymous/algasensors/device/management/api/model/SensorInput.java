@@ -1,14 +1,22 @@
 package com.anonymous.algasensors.device.management.api.model;
 
+import lombok.Builder;
 import lombok.Data;
+import lombok.NonNull;
 
 @Data
+@Builder
 public class SensorInput {
 
+    @NonNull
     private String name;
+    @NonNull
     private String ip;
+    @NonNull
     private String location;
+    @NonNull
     private String protocol;
+    @NonNull
     private String model;
 
 }
